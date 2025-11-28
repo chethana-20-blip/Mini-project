@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220">
+  <style>
+    .box { fill:#ffffff; stroke:#0f4c81; stroke-width:2; rx:10; }
+    .text { font-family: Inter, Arial, sans-serif; font-size:18px; fill:#0f4c81; font-weight:700; }
+    .arrow { stroke:#0f4c81; stroke-width:2; marker-end:url(#a);} 
+    .bg { fill:#fbfdff; }
+  </style>
+
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#0f4c81" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1000" height="220" />
+
+  <!-- Horizontal clean flow: one keyword per box -->
+  <g transform="translate(30,60)">
+    <rect class="box" x="0" y="0" width="120" height="80" />
+    <text x="60" y="48" text-anchor="middle" class="text">User</text>
+  </g>
+
+  <g transform="translate(170,60)">
+    <rect class="box" x="0" y="0" width="120" height="80" />
+    <text x="60" y="48" text-anchor="middle" class="text">UI</text>
+  </g>
+
+  <g transform="translate(310,60)">
+    <rect class="box" x="0" y="0" width="120" height="80" />
+    <text x="60" y="48" text-anchor="middle" class="text">Prompt</text>
+  </g>
+
+  <g transform="translate(450,60)">
+    <rect class="box" x="0" y="0" width="120" height="80" />
+    <text x="60" y="48" text-anchor="middle" class="text">Model</text>
+  </g>
+
+  <g transform="translate(590,60)">
+    <rect class="box" x="0" y="0" width="120" height="80" />
+    <text x="60" y="48" text-anchor="middle" class="text">Response</text>
+  </g>
+
+  <g transform="translate(730,60)">
+    <rect class="box" x="0" y="0" width="120" height="80" />
+    <text x="60" y="48" text-anchor="middle" class="text">Display</text>
+  </g>
+
+  <g transform="translate(870,60)">
+    <rect class="box" x="0" y="0" width="100" height="80" />
+    <text x="50" y="48" text-anchor="middle" class="text">Persist</text>
+  </g>
+
+  <!-- arrows -->
+  <line x1="150" y1="100" x2="170" y2="100" class="arrow" />
+  <line x1="290" y1="100" x2="310" y2="100" class="arrow" />
+  <line x1="430" y1="100" x2="450" y2="100" class="arrow" />
+  <line x1="570" y1="100" x2="590" y2="100" class="arrow" />
+  <line x1="710" y1="100" x2="730" y2="100" class="arrow" />
+  <line x1="850" y1="100" x2="870" y2="100" class="arrow" />
+
+  <text x="30" y="190" style="font-family:Inter, Arial; font-size:12px; fill:#12345a;">Note: the app displays generated SQL and persists history locally; it does not execute queries.</text>
+
+</svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="240" viewBox="0 0 1100 240">
+  <style>
+    .box { fill:#ffffff; stroke:#0f4c81; stroke-width:2; rx:10; }
+    .text { font-family: Inter, Arial, sans-serif; font-size:16px; fill:#0f4c81; font-weight:600; }
+    .arrow { stroke:#0f4c81; stroke-width:2; marker-end:url(#a);} 
+    .bg { fill:#f7fbff; }
+  </style>
+
+  <defs>
+    <marker id="a" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#0f4c81" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1100" height="240" rx="0" />
+
+  <!-- boxes -->
+  <g transform="translate(40,40)">
+    <rect class="box" x="0" y="0" width="120" height="80" />
+    <text x="60" y="48" text-anchor="middle" class="text">User</text>
+  </g>
+
+  <g transform="translate(200,40)">
+    <rect class="box" x="0" y="0" width="120" height="80" />
+    <text x="60" y="48" text-anchor="middle" class="text">UI</text>
+  </g>
+
+  <g transform="translate(360,40)">
+    <rect class="box" x="0" y="0" width="120" height="80" />
+    <text x="60" y="48" text-anchor="middle" class="text">Prompt</text>
+  </g>
+
+  <g transform="translate(520,40)">
+    <rect class="box" x="0" y="0" width="120" height="80" />
+    <text x="60" y="48" text-anchor="middle" class="text">Model</text>
+  </g>
+
+  <g transform="translate(680,40)">
+    <rect class="box" x="0" y="0" width="120" height="80" />
+    <text x="60" y="48" text-anchor="middle" class="text">Response</text>
+  </g>
+
+  <g transform="translate(840,40)">
+    <rect class="box" x="0" y="0" width="120" height="80" />
+    <text x="60" y="48" text-anchor="middle" class="text">Display</text>
+  </g>
+
+  <g transform="translate(1000,40)">
+    <rect class="box" x="0" y="0" width="90" height="80" />
+    <text x="45" y="48" text-anchor="middle" class="text">Persist</text>
+  </g>
+
+  <!-- arrows -->
+  <line x1="160" y1="80" x2="200" y2="80" class="arrow" />
+  <line x1="320" y1="80" x2="360" y2="80" class="arrow" />
+  <line x1="480" y1="80" x2="520" y2="80" class="arrow" />
+  <line x1="640" y1="80" x2="680" y2="80" class="arrow" />
+  <line x1="800" y1="80" x2="840" y2="80" class="arrow" />
+  <line x1="960" y1="80" x2="1000" y2="80" class="arrow" />
+
+  <!-- footer note -->
+  <text x="40" y="210" class="text" style="font-size:12px; font-weight:400; fill:#12345a;">Note: The app does not execute SQL; validate results before use.</text>
+
+</svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+  <style>
+    .box { fill: #ffffff; stroke: #0f4c81; stroke-width: 2; rx: 10; }
+    .box-alt { fill: #f6f8fa; stroke: #0f4c81; stroke-width: 1.5; rx: 8; }
+    .text { font-family: 'Inter', Arial, sans-serif; font-size:14px; fill:#0a2540; }
+    .title { font-family: 'Inter', Arial, sans-serif; font-size:20px; font-weight:700; fill:#0f4c81; }
+    .arrow { stroke:#0f4c81; stroke-width:2; marker-end: url(#arrowhead); }
+  </style>
+
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#0f4c81" />
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="40" y="40" class="title">Methodology: SQL Query Generator</text>
+
+  <!-- User input -->
+  <rect x="40" y="80" width="200" height="70" class="box"/>
+  <text x="150" y="115" text-anchor="middle" class="text">User</text>
+  <text x="150" y="135" text-anchor="middle" class="text">(natural language)</text>
+
+  <!-- UI -->
+  <rect x="300" y="60" width="220" height="110" class="box-alt"/>
+  <text x="410" y="95" text-anchor="middle" class="text">Streamlit UI</text>
+  <text x="410" y="115" text-anchor="middle" class="text">(model, temp, schema)</text>
+
+  <!-- Prompt builder -->
+  <rect x="600" y="60" width="240" height="110" class="box"/>
+  <text x="720" y="95" text-anchor="middle" class="text">Prompt Builder</text>
+  <text x="720" y="115" text-anchor="middle" class="text">(system + optional schema)</text>
+
+  <!-- Model call -->
+  <rect x="920" y="60" width="220" height="110" class="box-alt"/>
+  <text x="1030" y="95" text-anchor="middle" class="text">LLM (OpenRouter)</text>
+  <text x="1030" y="115" text-anchor="middle" class="text">chat.completions.create()</text>
+
+  <!-- Arrows top row -->
+  <line x1="240" y1="115" x2="300" y2="115" class="arrow" />
+  <line x1="520" y1="115" x2="600" y2="115" class="arrow" />
+  <line x1="840" y1="115" x2="920" y2="115" class="arrow" />
+
+  <!-- Response handling box -->
+  <rect x="300" y="220" width="520" height="120" class="box"/>
+  <text x="560" y="250" text-anchor="middle" class="text">Response Handling</text>
+  <text x="560" y="270" text-anchor="middle" class="text">Extract text → html.escape(sql)</text>
+  <text x="560" y="290" text-anchor="middle" class="text">Format for display (pre, boxed)</text>
+
+  <!-- Display box -->
+  <rect x="40" y="380" width="360" height="140" class="box-alt"/>
+  <text x="220" y="420" text-anchor="middle" class="text">Display</text>
+  <text x="220" y="440" text-anchor="middle" class="text">(boxed SQL, Copy, Download)</text>
+
+  <!-- Persistence / History -->
+  <rect x="440" y="380" width="380" height="140" class="box-alt"/>
+  <text x="630" y="420" text-anchor="middle" class="text">History / Persistence</text>
+  <text x="630" y="440" text-anchor="middle" class="text">st.session_state + history.json</text>
+
+  <!-- Arrows down -->
+  <line x1="1030" y1="170" x2="700" y2="220" class="arrow" />
+  <line x1="720" y1="170" x2="720" y2="220" class="arrow" />
+  <line x1="410" y1="170" x2="520" y2="220" class="arrow" />
+
+  <line x1="520" y1="180" x2="520" y2="220" class="arrow" />
+
+  <!-- Arrows from response to display and persistence -->
+  <line x1="520" y1="340" x2="220" y2="380" class="arrow" />
+  <line x1="520" y1="340" x2="630" y2="380" class="arrow" />
+
+  <!-- Notes -->
+  <text x="40" y="550" class="text">Notes: No SQL execution performed; model may hallucinate. Validate before use in production.</text>
+
+</svg>
